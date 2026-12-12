@@ -1103,10 +1103,9 @@ function renderDrill() {
     d.selectedCharIdx !== null && chars[d.selectedCharIdx] ? chars[d.selectedCharIdx] : null;
 
   appEl.innerHTML = `
-    ${renderHeader(false)}
+    <div class="drill-unit">${esc(d.title)}</div>
     <div class="drill-top">
       <button type="button" class="btn btn-ghost" id="quitDrillBtn">← やめる</button>
-      <span>${esc(d.title)}</span>
       <span>${d.index + 1} / ${total}</span>
     </div>
     <div class="progress-bar">

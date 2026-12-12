@@ -752,3 +752,11 @@ body {
 
 /* Figure contents must never be clipped by flex shrinking */
 #app.drill-screen .question-card > * { flex-shrink: 0; }
+
+
+.drill-unit {
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+#app.drill-screen .drill-unit { flex-shrink: 0; }
