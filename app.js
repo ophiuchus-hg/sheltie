@@ -1152,6 +1152,7 @@ function renderDrill() {
         : ''
     }
 
+    <div class="bottom-slot">
     ${
       d.feedback
         ? d.feedback.isCorrect
@@ -1179,6 +1180,7 @@ function renderDrill() {
           </div>
         `
     }
+    </div>
   `;
 
   document.getElementById('quitDrillBtn').addEventListener('click', () => {

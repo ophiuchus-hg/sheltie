@@ -669,3 +669,46 @@ body {
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
 }
+
+
+/* No part may move vertically between states */
+#app.drill-screen { position: relative; }
+#app.drill-screen .progress-bar { flex: none; height: 10px; }
+#app.drill-screen .read-row {
+  height: 76px;
+  justify-content: flex-start;
+}
+#app.drill-screen .read-empty { margin-left: auto; }
+#app.drill-screen .alt-row {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: calc(12px + env(safe-area-inset-bottom) + 124px + 10px + 76px + 10px);
+  z-index: 5;
+  padding: 10px;
+  border-radius: 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+#app.drill-screen .bottom-slot {
+  flex-shrink: 0;
+  height: 124px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 10px;
+}
+#app.drill-screen .bottom-slot .actions { height: 56px; flex-shrink: 0; }
+#app.drill-screen .bottom-slot .actions .btn { height: 100%; }
+#app.drill-screen .bottom-slot .result {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+#app.drill-screen .bottom-slot .result.correct {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.4rem;
+}
