@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sheltie-v8';
+const CACHE_NAME = 'sheltie-v9';
 const PRECACHE_ASSETS = [
   './',
   'index.html',
@@ -18,7 +18,7 @@ self.addEventListener('install', (event) => {
   event.waitUntil(
     caches
       .open(CACHE_NAME)
-      .then((cache) => cache.addAll(PRECACHE_ASSETS))
+      .then((cache) => Promise.all(PRECACHE_ASSETS.map((asset) => fetch(asset, { cache: 'no-cache' }).then((res) => { if (res.ok) return cache.put(asset, res); }))))
       .then(() => self.skipWaiting())
   );
 });
@@ -50,7 +50,7 @@ self.addEventListener('fetch', (event) => {
   }
 
   event.respondWith(
-    fetch(request)
+    fetch(request.url, { cache: 'no-cache' })
         .then((response) => {
           if (response && response.ok) {
             const copy = response.clone();
