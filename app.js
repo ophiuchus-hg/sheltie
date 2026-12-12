@@ -1122,7 +1122,6 @@ function renderDrill() {
 
     <div class="pad-wrap">
       <canvas class="pad" id="drawPad"></canvas>
-      ${d.strokes.length === 0 ? `<div class="pad-hint">ここにこたえをかいてね</div>` : ''}
     </div>
 
     <div class="read-row" id="readRow">
@@ -1493,6 +1492,7 @@ function renderDone() {
 }
 
 function render() {
+  appEl.classList.toggle('drill-screen', state.screen === 'drill');
   if (state.screen === 'onboarding') {
     renderOnboarding();
   } else if (state.screen === 'home') {

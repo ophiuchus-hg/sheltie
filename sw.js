@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sheltie-v7';
+const CACHE_NAME = 'sheltie-v8';
 const PRECACHE_ASSETS = [
   './',
   'index.html',

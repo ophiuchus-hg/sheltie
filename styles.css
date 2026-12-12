@@ -644,3 +644,28 @@ body {
 }
 
 
+
+
+/* Drill: question area scrolls, pad/readout/buttons fixed at the bottom */
+#app.drill-screen {
+  height: 100dvh;
+  min-height: 0;
+  gap: 10px;
+  padding-bottom: calc(12px + env(safe-area-inset-bottom));
+  overflow: hidden;
+}
+#app.drill-screen .app-header,
+#app.drill-screen .drill-top,
+#app.drill-screen .pad-wrap,
+#app.drill-screen .read-row,
+#app.drill-screen .alt-row,
+#app.drill-screen .actions,
+#app.drill-screen .result {
+  flex-shrink: 0;
+}
+#app.drill-screen .question-card {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
