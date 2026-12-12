@@ -748,3 +748,7 @@ body {
   .result-overlay.correct { background: rgba(19, 41, 28, 0.9); color: #a7f3d0; }
   .result-overlay.wrong { background: rgba(47, 23, 23, 0.94); color: #fecaca; }
 }
+
+
+/* Figure contents must never be clipped by flex shrinking */
+#app.drill-screen .question-card > * { flex-shrink: 0; }

@@ -157,9 +157,11 @@ function renderCountCore(spec, compact = false) {
       const cellW = usableW / cols;
       const cellH = usableH / rows;
       const x = padX + c * cellW + (0.2 + rand() * 0.6) * cellW;
-      const y = padY + r * cellH + (0.2 + rand() * 0.6) * cellH;
+      const yPct = padY + r * cellH + (0.2 + rand() * 0.6) * cellH;
+      const half = fontSize / 2 + 4;
+      const y = Math.min(height - half, Math.max(half, (yPct / 100) * height));
       placed.push(
-        `<span style="position:absolute;left:${x.toFixed(1)}%;top:${y.toFixed(1)}%;transform:translate(-50%,-50%);font-size:${fontSize}px;line-height:1;user-select:none;">${glyph}</span>`
+        `<span style="position:absolute;left:${x.toFixed(1)}%;top:${y.toFixed(0)}px;transform:translate(-50%,-50%);font-size:${fontSize}px;line-height:1;user-select:none;">${glyph}</span>`
       );
     }
 
@@ -220,25 +222,3 @@ export function renderFigure(figure) {
   return "";
 }
 
-export function canSpeak() {
-  return (
-    typeof window !== "undefined" &&
-    "speechSynthesis" in window &&
-    typeof SpeechSynthesisUtterance !== "undefined"
-  );
-}
-
-export function speak(text) {
-  if (!canSpeak() || !text) return;
-  try {
-    const synth = window.speechSynthesis;
-    if (synth.speaking || synth.pending) {
-      synth.cancel();
-    }
-    const utter = new SpeechSynthesisUtterance(String(text));
-    utter.lang = "ja-JP";
-    synth.speak(utter);
-  } catch {
-    // ignore speech errors
-  }
-}

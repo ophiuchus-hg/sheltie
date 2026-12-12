@@ -13,7 +13,7 @@ import {
   validateBackup,
   importBackup
 } from './db.js';
-import { renderFigure, canSpeak, speak } from './figure.js';
+import { renderFigure } from './figure.js';
 
 const PROFILE_COLORS = [
   '#3b82f6',
@@ -1096,7 +1096,6 @@ function renderDrill() {
   const q = d.questions[d.index];
   const total = d.questions.length;
   const unitId = q.unit || d.unitId || '';
-  const showSpeak = isLowerElementary(unitId) && canSpeak();
   const figHtml = q.figure ? renderFigure(q.figure) : '';
   const pct = Math.round(((d.index + 1) / total) * 100);
   const chars = d.recognizedChars;
@@ -1116,7 +1115,6 @@ function renderDrill() {
 
     <div class="card question-card">
       <div class="question-text">${esc(q.question)}</div>
-      ${showSpeak ? `<button type="button" class="btn btn-ghost speak-btn" id="speakBtn">よむ</button>` : ''}
       ${figHtml ? `<div class="figure-wrap">${figHtml}</div>` : ''}
     </div>
 
@@ -1191,10 +1189,6 @@ function renderDrill() {
     loadData().then(render);
   });
 
-  const speakBtn = document.getElementById('speakBtn');
-  if (speakBtn) {
-    speakBtn.addEventListener('click', () => speak(q.question));
-  }
 
   setupCanvas();
   bindReadoutEvents();
