@@ -642,3 +642,42 @@ body {
   accent-color: var(--accent);
   cursor: pointer;
 }
+
+
+/* Drill screen: fill the viewport, handwriting pad takes all leftover space */
+#app.drill-screen {
+  height: 100dvh;
+  min-height: 0;
+  gap: 10px;
+  padding-bottom: calc(12px + env(safe-area-inset-bottom));
+  overflow: hidden;
+}
+#app.drill-screen .question-card {
+  flex-shrink: 0;
+}
+#app.drill-screen .figure-wrap {
+  max-height: 24dvh;
+}
+#app.drill-screen .pad-wrap {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+}
+#app.drill-screen .pad {
+  height: 100%;
+}
+#app.drill-screen .pad-hint {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  color: #9aa39a;
+}
+#app.drill-screen .read-row,
+#app.drill-screen .actions,
+#app.drill-screen .alt-row,
+#app.drill-screen .result {
+  flex-shrink: 0;
+}
