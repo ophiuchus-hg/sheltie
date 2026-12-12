@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sheltie-v2';
+const CACHE_NAME = 'sheltie-v3';
 const PRECACHE_ASSETS = [
   './',
   'index.html',
@@ -50,12 +50,7 @@ self.addEventListener('fetch', (event) => {
   }
 
   event.respondWith(
-    caches.match(request).then((cached) => {
-      if (cached) {
-        return cached;
-      }
-
-      return fetch(request)
+    fetch(request)
         .then((response) => {
           if (response && response.ok) {
             const copy = response.clone();
@@ -63,12 +58,15 @@ self.addEventListener('fetch', (event) => {
           }
           return response;
         })
-        .catch(() => {
+        .catch(async () => {
+          const cached = await caches.match(request);
+          if (cached) {
+            return cached;
+          }
           if (request.mode === 'navigate') {
             return caches.match('index.html');
           }
           return undefined;
-        });
-    })
+        })
   );
 });
