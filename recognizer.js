@@ -4,7 +4,7 @@
 // box would make them look like other characters.
 import { MODEL } from "./recognizer-model.js";
 
-const SIZE = 16;
+const SIZE = 20;
 
 function decodeWeights(b64, scale, rows, cols) {
   const bin = atob(b64);
