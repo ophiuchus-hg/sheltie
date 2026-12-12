@@ -24,7 +24,7 @@ const PROFILE_COLORS = [
   '#ec4899'
 ];
 const MAX_PROFILES = 6;
-const PAD_HEIGHT = 240;
+const PAD_HEIGHT = 170;
 const STROKE_WIDTH = 6;
 
 const appEl = document.getElementById('app');
