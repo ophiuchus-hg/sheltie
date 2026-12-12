@@ -683,7 +683,7 @@ body {
   position: absolute;
   left: 16px;
   right: 16px;
-  bottom: calc(12px + env(safe-area-inset-bottom) + 124px + 10px + 76px + 10px);
+  bottom: calc(12px + env(safe-area-inset-bottom) + 56px + 10px + 76px + 10px);
   z-index: 5;
   padding: 10px;
   border-radius: 14px;
@@ -693,7 +693,7 @@ body {
 }
 #app.drill-screen .bottom-slot {
   flex-shrink: 0;
-  height: 124px;
+  height: 56px;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -711,4 +711,40 @@ body {
   align-items: center;
   gap: 12px;
   font-size: 1.4rem;
+}
+
+
+/* ○× message overlays the handwriting pad */
+#app.drill-screen .pad-wrap { position: relative; }
+.result-overlay {
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 14px 18px;
+  text-align: center;
+  font-weight: 700;
+  overflow-y: auto;
+}
+.result-overlay.correct {
+  background: rgba(220, 252, 231, 0.88);
+  color: #14532d;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+.result-overlay .result-mark { font-size: 3.2rem; line-height: 1; }
+.result-overlay.wrong {
+  background: rgba(254, 242, 242, 0.94);
+  color: #991b1b;
+  align-items: flex-start;
+  text-align: left;
+  justify-content: flex-start;
+}
+@media (prefers-color-scheme: dark) {
+  .result-overlay.correct { background: rgba(19, 41, 28, 0.9); color: #a7f3d0; }
+  .result-overlay.wrong { background: rgba(47, 23, 23, 0.94); color: #fecaca; }
 }

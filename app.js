@@ -1122,6 +1122,17 @@ function renderDrill() {
 
     <div class="pad-wrap">
       <canvas class="pad" id="drawPad"></canvas>
+      ${
+        d.feedback
+          ? d.feedback.isCorrect
+            ? `<div class="result-overlay correct" id="correctBanner"><div class="result-mark">○</div><div>せいかい！</div></div>`
+            : `<div class="result-overlay wrong">
+                 <div class="result-head">× 自分の答え: ${esc(d.feedback.userAnswer)} ／ 正解: ${esc(q.answer)}</div>
+                 ${q.explanation ? `<div class="result-sub">${esc(q.explanation)}</div>` : ''}
+                 <div class="result-sub">復習に保存したよ。明日また出すね</div>
+               </div>`
+          : ''
+      }
     </div>
 
     <div class="read-row" id="readRow">
@@ -1156,18 +1167,8 @@ function renderDrill() {
     ${
       d.feedback
         ? d.feedback.isCorrect
-          ? `
-            <div class="result correct" id="correctBanner">
-              <div>○</div>
-              <div class="result-sub">せいかい！</div>
-            </div>
-          `
+          ? `<div class="actions"></div>`
           : `
-            <div class="result wrong">
-              <div>× 自分の答え: ${esc(d.feedback.userAnswer)} ／ 正解: ${esc(q.answer)}</div>
-              ${q.explanation ? `<div class="result-sub">${esc(q.explanation)}</div>` : ''}
-              <div class="result-sub">復習に保存したよ。明日また出すね</div>
-            </div>
             <div class="actions">
               <button type="button" class="btn btn-primary" id="nextQuestionBtn">次へ</button>
             </div>
