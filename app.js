@@ -1104,6 +1104,7 @@ function renderDrill() {
     d.selectedCharIdx !== null && chars[d.selectedCharIdx] ? chars[d.selectedCharIdx] : null;
 
   appEl.innerHTML = `
+    ${renderHeader(false)}
     <div class="drill-top">
       <button type="button" class="btn btn-ghost" id="quitDrillBtn">← やめる</button>
       <span>${esc(d.title)}</span>
@@ -1267,13 +1268,13 @@ function setupCanvas() {
   if (!canvas || !state.drill) return;
 
   canvas.style.width = '100%';
-  canvas.style.height = '100%';
+  canvas.style.height = `${PAD_HEIGHT}px`;
   canvas.style.touchAction = 'none';
 
   const dpr = window.devicePixelRatio || 1;
   const rect = canvas.getBoundingClientRect();
   const cssWidth = Math.max(1, rect.width);
-  const cssHeight = Math.max(120, canvas.clientHeight || PAD_HEIGHT);
+  const cssHeight = PAD_HEIGHT;
 
   canvas.width = Math.round(cssWidth * dpr);
   canvas.height = Math.round(cssHeight * dpr);
@@ -1492,7 +1493,6 @@ function renderDone() {
 }
 
 function render() {
-  appEl.classList.toggle('drill-screen', state.screen === 'drill');
   if (state.screen === 'onboarding') {
     renderOnboarding();
   } else if (state.screen === 'home') {
