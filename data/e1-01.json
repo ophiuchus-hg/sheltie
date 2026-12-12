@@ -1,0 +1,1467 @@
+[
+  {
+    "id": "e1-01-001",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "まるは なんこ あるかな？",
+    "answer": "7",
+    "explanation": "1つずつ ゆびで さしながら かぞえると、 7こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "circle",
+      "count": 7,
+      "layout": "row"
+    }
+  },
+  {
+    "id": "e1-01-002",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "えの なかの ほしを かぞえよう。 いくつ あるかな？",
+    "answer": "4",
+    "explanation": "1つずつ ゆびで さしながら かぞえると、 4こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "star",
+      "count": 4,
+      "layout": "two-rows"
+    }
+  },
+  {
+    "id": "e1-01-003",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "さんかくは なんこ あるかな？",
+    "answer": "2",
+    "explanation": "1つずつ ゆびで さしながら かぞえると、 2こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "triangle",
+      "count": 2,
+      "layout": "scatter"
+    }
+  },
+  {
+    "id": "e1-01-004",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "えの なかの しかくを かぞえよう。 いくつ あるかな？",
+    "answer": "5",
+    "explanation": "1つずつ ゆびで さしながら かぞえると、 5こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "square",
+      "count": 5,
+      "layout": "grouped"
+    }
+  },
+  {
+    "id": "e1-01-005",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "はあとは なんこ あるかな？",
+    "answer": "5",
+    "explanation": "1つずつ ゆびで さしながら かぞえると、 5こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "heart",
+      "count": 5,
+      "layout": "row"
+    }
+  },
+  {
+    "id": "e1-01-006",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "えの なかの りんごを かぞえよう。 いくつ あるかな？",
+    "answer": "1",
+    "explanation": "りんごを かぞえると、 1つ あるよ。 こたえは 1だね。",
+    "figure": {
+      "kind": "count",
+      "object": "apple",
+      "count": 1,
+      "layout": "two-rows"
+    }
+  },
+  {
+    "id": "e1-01-007",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "まるは なんこ あるかな？",
+    "answer": "10",
+    "explanation": "1つずつ ゆびで さしながら かぞえると、 10こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "circle",
+      "count": 10,
+      "layout": "grouped"
+    }
+  },
+  {
+    "id": "e1-01-008",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "えの なかの ほしを かぞえよう。 いくつ あるかな？",
+    "answer": "7",
+    "explanation": "1つずつ ゆびで さしながら かぞえると、 7こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "star",
+      "count": 7,
+      "layout": "row"
+    }
+  },
+  {
+    "id": "e1-01-009",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "さんかくは なんこ あるかな？",
+    "answer": "3",
+    "explanation": "1つずつ ゆびで さしながら かぞえると、 3こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "triangle",
+      "count": 3,
+      "layout": "two-rows"
+    }
+  },
+  {
+    "id": "e1-01-010",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "えの なかの しかくを かぞえよう。 いくつ あるかな？",
+    "answer": "7",
+    "explanation": "1つずつ ゆびで さしながら かぞえると、 7こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "square",
+      "count": 7,
+      "layout": "scatter"
+    }
+  },
+  {
+    "id": "e1-01-011",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "はあとは なんこ あるかな？",
+    "answer": "6",
+    "explanation": "1つずつ ゆびで さしながら かぞえると、 6こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "heart",
+      "count": 6,
+      "layout": "grouped"
+    }
+  },
+  {
+    "id": "e1-01-012",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "えの なかの りんごを かぞえよう。 いくつ あるかな？",
+    "answer": "2",
+    "explanation": "1つずつ ゆびで さしながら かぞえると、 2こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "apple",
+      "count": 2,
+      "layout": "row"
+    }
+  },
+  {
+    "id": "e1-01-013",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "まるは なんこ あるかな？",
+    "answer": "4",
+    "explanation": "1つずつ ゆびで さしながら かぞえると、 4こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "circle",
+      "count": 4,
+      "layout": "scatter"
+    }
+  },
+  {
+    "id": "e1-01-014",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "えの なかの ほしを かぞえよう。 いくつ あるかな？",
+    "answer": "8",
+    "explanation": "1つずつ ゆびで さしながら かぞえると、 8こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "star",
+      "count": 8,
+      "layout": "grouped"
+    }
+  },
+  {
+    "id": "e1-01-015",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "さんかくは なんこ あるかな？",
+    "answer": "1",
+    "explanation": "さんかくを かぞえると、 1つ あるよ。 こたえは 1だね。",
+    "figure": {
+      "kind": "count",
+      "object": "triangle",
+      "count": 1,
+      "layout": "row"
+    }
+  },
+  {
+    "id": "e1-01-016",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "えの なかの しかくを かぞえよう。 いくつ あるかな？",
+    "answer": "6",
+    "explanation": "1つずつ ゆびで さしながら かぞえると、 6こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "square",
+      "count": 6,
+      "layout": "two-rows"
+    }
+  },
+  {
+    "id": "e1-01-017",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "はあとは なんこ あるかな？",
+    "answer": "5",
+    "explanation": "1つずつ ゆびで さしながら かぞえると、 5こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "heart",
+      "count": 5,
+      "layout": "scatter"
+    }
+  },
+  {
+    "id": "e1-01-018",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "えの なかの りんごを かぞえよう。 いくつ あるかな？",
+    "answer": "9",
+    "explanation": "1つずつ ゆびで さしながら かぞえると、 9こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "apple",
+      "count": 9,
+      "layout": "grouped"
+    }
+  },
+  {
+    "id": "e1-01-019",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "まるは なんこ あるかな？",
+    "answer": "3",
+    "explanation": "1つずつ ゆびで さしながら かぞえると、 3こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "circle",
+      "count": 3,
+      "layout": "two-rows"
+    }
+  },
+  {
+    "id": "e1-01-020",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "えの なかの ほしを かぞえよう。 いくつ あるかな？",
+    "answer": "3",
+    "explanation": "1つずつ ゆびで さしながら かぞえると、 3こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "star",
+      "count": 3,
+      "layout": "scatter"
+    }
+  },
+  {
+    "id": "e1-01-021",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "さんかくは なんこ あるかな？",
+    "answer": "10",
+    "explanation": "1つずつ ゆびで さしながら かぞえると、 10こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "triangle",
+      "count": 10,
+      "layout": "grouped"
+    }
+  },
+  {
+    "id": "e1-01-022",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "えの なかの しかくを かぞえよう。 いくつ あるかな？",
+    "answer": "9",
+    "explanation": "1つずつ ゆびで さしながら かぞえると、 9こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "square",
+      "count": 9,
+      "layout": "row"
+    }
+  },
+  {
+    "id": "e1-01-023",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "はあとは なんこ あるかな？",
+    "answer": "8",
+    "explanation": "1つずつ ゆびで さしながら かぞえると、 8こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "heart",
+      "count": 8,
+      "layout": "two-rows"
+    }
+  },
+  {
+    "id": "e1-01-024",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "count",
+    "type": "number",
+    "question": "えの なかの りんごを かぞえよう。 いくつ あるかな？",
+    "answer": "9",
+    "explanation": "1つずつ ゆびで さしながら かぞえると、 9こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "apple",
+      "count": 9,
+      "layout": "scatter"
+    }
+  },
+  {
+    "id": "e1-01-025",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "sequence",
+    "type": "number",
+    "question": "□に はいる かずは いくつ かな？\n6・□・4・3・2",
+    "answer": "5",
+    "explanation": "1ずつ ちいさく なる ならびだよ。 6の つぎは 5だね。"
+  },
+  {
+    "id": "e1-01-026",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "sequence",
+    "type": "number",
+    "question": "1・□・3・4・5\n□に はいる かずを かこう。",
+    "answer": "2",
+    "explanation": "1ずつ おおきく なる ならびだよ。 1の つぎは 2だね。"
+  },
+  {
+    "id": "e1-01-027",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "sequence",
+    "type": "number",
+    "question": "□に はいる かずは いくつ かな？\n4・5・□・7・8",
+    "answer": "6",
+    "explanation": "1ずつ おおきく なる ならびだよ。 5の つぎは 6だね。"
+  },
+  {
+    "id": "e1-01-028",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "sequence",
+    "type": "number",
+    "question": "3・4・5・□・7\n□に はいる かずを かこう。",
+    "answer": "6",
+    "explanation": "1ずつ おおきく なる ならびだよ。 5の つぎは 6だね。"
+  },
+  {
+    "id": "e1-01-029",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "sequence",
+    "type": "number",
+    "question": "□に はいる かずは いくつ かな？\n2・□・4・5・6",
+    "answer": "3",
+    "explanation": "1ずつ おおきく なる ならびだよ。 2の つぎは 3だね。"
+  },
+  {
+    "id": "e1-01-030",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "sequence",
+    "type": "number",
+    "question": "3・4・□・6・7\n□に はいる かずを かこう。",
+    "answer": "5",
+    "explanation": "1ずつ おおきく なる ならびだよ。 4の つぎは 5だね。"
+  },
+  {
+    "id": "e1-01-031",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "sequence",
+    "type": "number",
+    "question": "□に はいる かずは いくつ かな？\n8・7・6・□・4",
+    "answer": "5",
+    "explanation": "1ずつ ちいさく なる ならびだよ。 6の つぎは 5だね。"
+  },
+  {
+    "id": "e1-01-032",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "sequence",
+    "type": "number",
+    "question": "0・1・2・□・4\n□に はいる かずを かこう。",
+    "answer": "3",
+    "explanation": "1ずつ おおきく なる ならびだよ。 2の つぎは 3だね。"
+  },
+  {
+    "id": "e1-01-033",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "sequence",
+    "type": "number",
+    "question": "□に はいる かずは いくつ かな？\n8・□・6・5・4",
+    "answer": "7",
+    "explanation": "1ずつ ちいさく なる ならびだよ。 8の つぎは 7だね。"
+  },
+  {
+    "id": "e1-01-034",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "sequence",
+    "type": "number",
+    "question": "10・9・8・□・6\n□に はいる かずを かこう。",
+    "answer": "7",
+    "explanation": "1ずつ ちいさく なる ならびだよ。 8の つぎは 7だね。"
+  },
+  {
+    "id": "e1-01-035",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "sequence",
+    "type": "number",
+    "question": "□に はいる かずは いくつ かな？\n4・5・6・□・8",
+    "answer": "7",
+    "explanation": "1ずつ おおきく なる ならびだよ。 6の つぎは 7だね。"
+  },
+  {
+    "id": "e1-01-036",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "sequence",
+    "type": "number",
+    "question": "3・□・5・6・7\n□に はいる かずを かこう。",
+    "answer": "4",
+    "explanation": "1ずつ おおきく なる ならびだよ。 3の つぎは 4だね。"
+  },
+  {
+    "id": "e1-01-037",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "sequence",
+    "type": "number",
+    "question": "□に はいる かずは いくつ かな？\n2・3・□・5・6",
+    "answer": "4",
+    "explanation": "1ずつ おおきく なる ならびだよ。 3の つぎは 4だね。"
+  },
+  {
+    "id": "e1-01-038",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "sequence",
+    "type": "number",
+    "question": "1・2・□・4・5\n□に はいる かずを かこう。",
+    "answer": "3",
+    "explanation": "1ずつ おおきく なる ならびだよ。 2の つぎは 3だね。"
+  },
+  {
+    "id": "e1-01-039",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "sequence",
+    "type": "number",
+    "question": "□に はいる かずは いくつ かな？\n4・□・6・7・8",
+    "answer": "5",
+    "explanation": "1ずつ おおきく なる ならびだよ。 4の つぎは 5だね。"
+  },
+  {
+    "id": "e1-01-040",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "sequence",
+    "type": "number",
+    "question": "7・□・5・4・3\n□に はいる かずを かこう。",
+    "answer": "6",
+    "explanation": "1ずつ ちいさく なる ならびだよ。 7の つぎは 6だね。"
+  },
+  {
+    "id": "e1-01-041",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "sequence",
+    "type": "number",
+    "question": "□に はいる かずは いくつ かな？\n6・7・8・□・10",
+    "answer": "9",
+    "explanation": "1ずつ おおきく なる ならびだよ。 8の つぎは 9だね。"
+  },
+  {
+    "id": "e1-01-042",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "sequence",
+    "type": "number",
+    "question": "7・6・5・□・3\n□に はいる かずを かこう。",
+    "answer": "4",
+    "explanation": "1ずつ ちいさく なる ならびだよ。 5の つぎは 4だね。"
+  },
+  {
+    "id": "e1-01-043",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "compare",
+    "type": "number",
+    "question": "6と 2では、 おおきい かずは どちら かな？ かずで かこう。",
+    "answer": "6",
+    "explanation": "6と 2を くらべると、 6の ほうが おおきいよ。"
+  },
+  {
+    "id": "e1-01-044",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "compare",
+    "type": "number",
+    "question": "5と 7では、 ちいさい かずは どちら かな？ かずで かこう。",
+    "answer": "5",
+    "explanation": "5と 7を くらべると、 5の ほうが ちいさいよ。"
+  },
+  {
+    "id": "e1-01-045",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "compare",
+    "type": "number",
+    "question": "0と 10では、 おおきい かずは どちら かな？ かずで かこう。",
+    "answer": "10",
+    "explanation": "0と 10を くらべると、 10の ほうが おおきいよ。"
+  },
+  {
+    "id": "e1-01-046",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "compare",
+    "type": "number",
+    "question": "0と 2では、 ちいさい かずは どちら かな？ かずで かこう。",
+    "answer": "0",
+    "explanation": "0と 2を くらべると、 0の ほうが ちいさいよ。"
+  },
+  {
+    "id": "e1-01-047",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "compare",
+    "type": "number",
+    "question": "9と 10では、 おおきい かずは どちら かな？ かずで かこう。",
+    "answer": "10",
+    "explanation": "9と 10を くらべると、 10の ほうが おおきいよ。"
+  },
+  {
+    "id": "e1-01-048",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "compare",
+    "type": "number",
+    "question": "5と 9では、 ちいさい かずは どちら かな？ かずで かこう。",
+    "answer": "5",
+    "explanation": "5と 9を くらべると、 5の ほうが ちいさいよ。"
+  },
+  {
+    "id": "e1-01-049",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "compare",
+    "type": "number",
+    "question": "4と 10では、 おおきい かずは どちら かな？ かずで かこう。",
+    "answer": "10",
+    "explanation": "4と 10を くらべると、 10の ほうが おおきいよ。"
+  },
+  {
+    "id": "e1-01-050",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "compare",
+    "type": "number",
+    "question": "4と 3では、 ちいさい かずは どちら かな？ かずで かこう。",
+    "answer": "3",
+    "explanation": "4と 3を くらべると、 3の ほうが ちいさいよ。"
+  },
+  {
+    "id": "e1-01-051",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "compare",
+    "type": "number",
+    "question": "4と 2では、 おおきい かずは どちら かな？ かずで かこう。",
+    "answer": "4",
+    "explanation": "4と 2を くらべると、 4の ほうが おおきいよ。"
+  },
+  {
+    "id": "e1-01-052",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "compare",
+    "type": "number",
+    "question": "4と 5では、 ちいさい かずは どちら かな？ かずで かこう。",
+    "answer": "4",
+    "explanation": "4と 5を くらべると、 4の ほうが ちいさいよ。"
+  },
+  {
+    "id": "e1-01-053",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "compare",
+    "type": "number",
+    "question": "8と 7では、 おおきい かずは どちら かな？ かずで かこう。",
+    "answer": "8",
+    "explanation": "8と 7を くらべると、 8の ほうが おおきいよ。"
+  },
+  {
+    "id": "e1-01-054",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "compare",
+    "type": "number",
+    "question": "2と 9では、 ちいさい かずは どちら かな？ かずで かこう。",
+    "answer": "2",
+    "explanation": "2と 9を くらべると、 2の ほうが ちいさいよ。"
+  },
+  {
+    "id": "e1-01-055",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "compare",
+    "type": "number",
+    "question": "6と 1では、 おおきい かずは どちら かな？ かずで かこう。",
+    "answer": "6",
+    "explanation": "6と 1を くらべると、 6の ほうが おおきいよ。"
+  },
+  {
+    "id": "e1-01-056",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "compare",
+    "type": "number",
+    "question": "8と 5では、 ちいさい かずは どちら かな？ かずで かこう。",
+    "answer": "5",
+    "explanation": "8と 5を くらべると、 5の ほうが ちいさいよ。"
+  },
+  {
+    "id": "e1-01-057",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "compare",
+    "type": "number",
+    "question": "4と 1では、 おおきい かずは どちら かな？ かずで かこう。",
+    "answer": "4",
+    "explanation": "4と 1を くらべると、 4の ほうが おおきいよ。"
+  },
+  {
+    "id": "e1-01-058",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "compare",
+    "type": "number",
+    "question": "10と 2では、 ちいさい かずは どちら かな？ かずで かこう。",
+    "answer": "2",
+    "explanation": "10と 2を くらべると、 2の ほうが ちいさいよ。"
+  },
+  {
+    "id": "e1-01-059",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "compare",
+    "type": "number",
+    "question": "6と 3では、 おおきい かずは どちら かな？ かずで かこう。",
+    "answer": "6",
+    "explanation": "6と 3を くらべると、 6の ほうが おおきいよ。"
+  },
+  {
+    "id": "e1-01-060",
+    "unit": "e1-01",
+    "level": "basic",
+    "pattern": "compare",
+    "type": "number",
+    "question": "1と 7では、 ちいさい かずは どちら かな？ かずで かこう。",
+    "answer": "1",
+    "explanation": "1と 7を くらべると、 1の ほうが ちいさいよ。"
+  },
+  {
+    "id": "e1-01-061",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "grouping",
+    "type": "number",
+    "question": "5の まとまりを つかって かぞえよう。 ほしは ぜんぶで なんこ あるかな？",
+    "answer": "7",
+    "explanation": "5の まとまりと あと 2こで、 ぜんぶで 7こに なるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "star",
+      "count": 7,
+      "layout": "grouped",
+      "groups": [
+        5,
+        2
+      ]
+    }
+  },
+  {
+    "id": "e1-01-062",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "grouping",
+    "type": "number",
+    "question": "5の まとまりが 2つ あるよ。 さんかくは ぜんぶで なんこ あるかな？",
+    "answer": "10",
+    "explanation": "5の まとまりが 2つで、 10に なるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "triangle",
+      "count": 10,
+      "layout": "grouped",
+      "groups": [
+        5,
+        5
+      ]
+    }
+  },
+  {
+    "id": "e1-01-063",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "grouping",
+    "type": "number",
+    "question": "5の まとまりを つかって かぞえよう。 はあとは ぜんぶで なんこ あるかな？",
+    "answer": "9",
+    "explanation": "5の まとまりと あと 4こで、 ぜんぶで 9こに なるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "heart",
+      "count": 9,
+      "layout": "grouped",
+      "groups": [
+        5,
+        4
+      ]
+    }
+  },
+  {
+    "id": "e1-01-064",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "grouping",
+    "type": "number",
+    "question": "5の まとまりを つかって かぞえよう。 どんぐりは ぜんぶで なんこ あるかな？",
+    "answer": "8",
+    "explanation": "5の まとまりと あと 3こで、 ぜんぶで 8こに なるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "acorn",
+      "count": 8,
+      "layout": "grouped",
+      "groups": [
+        5,
+        3
+      ]
+    }
+  },
+  {
+    "id": "e1-01-065",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "grouping",
+    "type": "number",
+    "question": "10の まとまりが 1つ あるよ。 まるは ぜんぶで なんこ あるかな？",
+    "answer": "10",
+    "explanation": "10の まとまりが 1つ あるから、 10こに なるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "circle",
+      "count": 10,
+      "layout": "grouped",
+      "groups": [
+        10
+      ]
+    }
+  },
+  {
+    "id": "e1-01-066",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "grouping",
+    "type": "number",
+    "question": "5の まとまりを つかって かぞえよう。 あめは ぜんぶで なんこ あるかな？",
+    "answer": "9",
+    "explanation": "5の まとまりと あと 4こで、 ぜんぶで 9こに なるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "candy",
+      "count": 9,
+      "layout": "grouped",
+      "groups": [
+        5,
+        4
+      ]
+    }
+  },
+  {
+    "id": "e1-01-067",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "grouping",
+    "type": "number",
+    "question": "5の まとまりを つかって かぞえよう。 しかくは ぜんぶで なんこ あるかな？",
+    "answer": "7",
+    "explanation": "5の まとまりと あと 2こで、 ぜんぶで 7こに なるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "square",
+      "count": 7,
+      "layout": "grouped",
+      "groups": [
+        5,
+        2
+      ]
+    }
+  },
+  {
+    "id": "e1-01-068",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "grouping",
+    "type": "number",
+    "question": "5の まとまりを つかって かぞえよう。 りんごは ぜんぶで なんこ あるかな？",
+    "answer": "8",
+    "explanation": "5の まとまりと あと 3こで、 ぜんぶで 8こに なるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "apple",
+      "count": 8,
+      "layout": "grouped",
+      "groups": [
+        5,
+        3
+      ]
+    }
+  },
+  {
+    "id": "e1-01-069",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "grouping",
+    "type": "number",
+    "question": "5の まとまりを つかって かぞえよう。 ほしは ぜんぶで なんこ あるかな？",
+    "answer": "6",
+    "explanation": "5の まとまりと あと 1こで、 ぜんぶで 6こに なるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "star",
+      "count": 6,
+      "layout": "grouped",
+      "groups": [
+        5,
+        1
+      ]
+    }
+  },
+  {
+    "id": "e1-01-070",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "grouping",
+    "type": "number",
+    "question": "5の まとまりを つかって かぞえよう。 まるは ぜんぶで なんこ あるかな？",
+    "answer": "6",
+    "explanation": "5の まとまりと あと 1こで、 ぜんぶで 6こに なるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "circle",
+      "count": 6,
+      "layout": "grouped",
+      "groups": [
+        5,
+        1
+      ]
+    }
+  },
+  {
+    "id": "e1-01-071",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "same-number",
+    "type": "number",
+    "question": "「2・4・5・7」の なかから、 えの あめと おなじ かずを えらんで かこう。",
+    "answer": "7",
+    "explanation": "えの あめを かぞえると 7こ あるから、 おなじ かずは 7だよ。",
+    "figure": {
+      "kind": "count",
+      "object": "candy",
+      "count": 7,
+      "layout": "row"
+    }
+  },
+  {
+    "id": "e1-01-072",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "same-number",
+    "type": "number",
+    "question": "「1・3・5・8」の なかから、 えの さんかくと おなじ かずを えらんで かこう。",
+    "answer": "3",
+    "explanation": "えの さんかくを かぞえると 3こ あるから、 おなじ かずは 3だよ。",
+    "figure": {
+      "kind": "count",
+      "object": "triangle",
+      "count": 3,
+      "layout": "two-rows"
+    }
+  },
+  {
+    "id": "e1-01-073",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "same-number",
+    "type": "number",
+    "question": "「3・4・6・8」の なかから、 えの りんごと おなじ かずを えらんで かこう。",
+    "answer": "6",
+    "explanation": "えの りんごを かぞえると 6こ あるから、 おなじ かずは 6だよ。",
+    "figure": {
+      "kind": "count",
+      "object": "apple",
+      "count": 6,
+      "layout": "scatter"
+    }
+  },
+  {
+    "id": "e1-01-074",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "same-number",
+    "type": "number",
+    "question": "「2・3・5・9」の なかから、 えの ほしと おなじ かずを えらんで かこう。",
+    "answer": "5",
+    "explanation": "えの ほしを かぞえると 5こ あるから、 おなじ かずは 5だよ。",
+    "figure": {
+      "kind": "count",
+      "object": "star",
+      "count": 5,
+      "layout": "row"
+    }
+  },
+  {
+    "id": "e1-01-075",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "same-number",
+    "type": "number",
+    "question": "「2・3・6・7」の なかから、 えの しかくと おなじ かずを えらんで かこう。",
+    "answer": "2",
+    "explanation": "えの しかくを かぞえると 2こ あるから、 おなじ かずは 2だよ。",
+    "figure": {
+      "kind": "count",
+      "object": "square",
+      "count": 2,
+      "layout": "two-rows"
+    }
+  },
+  {
+    "id": "e1-01-076",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "same-number",
+    "type": "number",
+    "question": "「4・6・9・10」の なかから、 えの はあとと おなじ かずを えらんで かこう。",
+    "answer": "9",
+    "explanation": "えの はあとを かぞえると 9こ あるから、 おなじ かずは 9だよ。",
+    "figure": {
+      "kind": "count",
+      "object": "heart",
+      "count": 9,
+      "layout": "scatter"
+    }
+  },
+  {
+    "id": "e1-01-077",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "same-number",
+    "type": "number",
+    "question": "「1・5・8・10」の なかから、 えの どんぐりと おなじ かずを えらんで かこう。",
+    "answer": "8",
+    "explanation": "えの どんぐりを かぞえると 8こ あるから、 おなじ かずは 8だよ。",
+    "figure": {
+      "kind": "count",
+      "object": "acorn",
+      "count": 8,
+      "layout": "row"
+    }
+  },
+  {
+    "id": "e1-01-078",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "same-number",
+    "type": "number",
+    "question": "「3・4・5・8」の なかから、 えの まると おなじ かずを えらんで かこう。",
+    "answer": "4",
+    "explanation": "えの まるを かぞえると 4こ あるから、 おなじ かずは 4だよ。",
+    "figure": {
+      "kind": "count",
+      "object": "circle",
+      "count": 4,
+      "layout": "two-rows"
+    }
+  },
+  {
+    "id": "e1-01-079",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "zero-one-to-one",
+    "type": "number",
+    "question": "おさらの うえに りんごは なんこ あるかな？",
+    "answer": "0",
+    "explanation": "なにも ないときは 0と かくよ。 こたえは 0だよ。",
+    "figure": {
+      "kind": "count",
+      "object": "plate",
+      "count": 0,
+      "layout": "row"
+    }
+  },
+  {
+    "id": "e1-01-080",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "zero-one-to-one",
+    "type": "number",
+    "question": "はこの なかに あめは なんこ はいって いるかな？",
+    "answer": "0",
+    "explanation": "なにも ないときは 0と かくよ。 こたえは 0だよ。",
+    "figure": {
+      "kind": "count",
+      "object": "box",
+      "count": 0,
+      "layout": "row"
+    }
+  },
+  {
+    "id": "e1-01-081",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "zero-one-to-one",
+    "type": "number",
+    "question": "こっぷの なかに いちごは なんこ あるかな？",
+    "answer": "0",
+    "explanation": "なにも ないときは 0と かくよ。 こたえは 0だよ。",
+    "figure": {
+      "kind": "count",
+      "object": "cup",
+      "count": 0,
+      "layout": "row"
+    }
+  },
+  {
+    "id": "e1-01-082",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "zero-one-to-one",
+    "type": "number",
+    "question": "かごの なかに みかんは なんこ あるかな？",
+    "answer": "0",
+    "explanation": "なにも ないときは 0と かくよ。 こたえは 0だよ。",
+    "figure": {
+      "kind": "count",
+      "object": "basket",
+      "count": 0,
+      "layout": "row"
+    }
+  },
+  {
+    "id": "e1-01-083",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "zero-one-to-one",
+    "type": "number",
+    "question": "りんごが 3こ あるよ。 おさらに 1こずつ のせるには、 おさらは なんまい いるかな？",
+    "answer": "3",
+    "explanation": "1つずつ ぴったり ならべると おなじ かずだけ いるよ。 かぞえると 3だから、 こたえは 3だよ。",
+    "figure": {
+      "kind": "count",
+      "object": "apple",
+      "count": 3,
+      "layout": "row"
+    }
+  },
+  {
+    "id": "e1-01-084",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "zero-one-to-one",
+    "type": "number",
+    "question": "こっぷが 4こ あるよ。 1つに 1ぽんずつ すぷうんを いれると、 すぷうんは なんほん いるかな？",
+    "answer": "4",
+    "explanation": "1つずつ ぴったり ならべると おなじ かずだけ いるよ。 かぞえると 4だから、 こたえは 4だよ。",
+    "figure": {
+      "kind": "count",
+      "object": "cup",
+      "count": 4,
+      "layout": "row"
+    }
+  },
+  {
+    "id": "e1-01-085",
+    "unit": "e1-01",
+    "level": "applied",
+    "pattern": "zero-one-to-one",
+    "type": "number",
+    "question": "はなが 7ほん あるよ。 かびんに 1ぽんずつ さすには、 かびんは いくつ いるかな？",
+    "answer": "7",
+    "explanation": "1つずつ ぴったり ならべると おなじ かずだけ いるよ。 かぞえると 7だから、 こたえは 7だよ。",
+    "figure": {
+      "kind": "count",
+      "object": "flower",
+      "count": 7,
+      "layout": "row"
+    }
+  },
+  {
+    "id": "e1-01-086",
+    "unit": "e1-01",
+    "level": "word",
+    "pattern": "word-count",
+    "type": "number",
+    "question": "つくえの うえに りんごが ならんで いるよ。 りんごは なんこ あるかな？",
+    "answer": "6",
+    "explanation": "えを みて 1つずつ かぞえると、 6こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "apple",
+      "count": 6,
+      "layout": "row"
+    }
+  },
+  {
+    "id": "e1-01-087",
+    "unit": "e1-01",
+    "level": "word",
+    "pattern": "word-count",
+    "type": "number",
+    "question": "きの えだに とりが とまって いるよ。 とりは なんわ いるかな？",
+    "answer": "3",
+    "explanation": "えを みて 1つずつ かぞえると、 3わ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "bird",
+      "count": 3,
+      "layout": "scatter"
+    }
+  },
+  {
+    "id": "e1-01-088",
+    "unit": "e1-01",
+    "level": "word",
+    "pattern": "word-count",
+    "type": "number",
+    "question": "いけの なかに さかなが およいで いるよ。 さかなは なんびき いるかな？",
+    "answer": "5",
+    "explanation": "えを みて 1つずつ かぞえると、 5ひき あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "fish",
+      "count": 5,
+      "layout": "scatter"
+    }
+  },
+  {
+    "id": "e1-01-089",
+    "unit": "e1-01",
+    "level": "word",
+    "pattern": "word-count",
+    "type": "number",
+    "question": "にわに はなが さいて いるよ。 はなは なんほん さいて いるかな？",
+    "answer": "2",
+    "explanation": "えを みて 1つずつ かぞえると、 2ほん あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "flower",
+      "count": 2,
+      "layout": "two-rows"
+    }
+  },
+  {
+    "id": "e1-01-090",
+    "unit": "e1-01",
+    "level": "word",
+    "pattern": "word-count",
+    "type": "number",
+    "question": "ふでばこの なかに えんぴつが はいって いるよ。 えんぴつは なんほん あるかな？",
+    "answer": "8",
+    "explanation": "えを みて 1つずつ かぞえると、 8ぽん あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "pencil",
+      "count": 8,
+      "layout": "row"
+    }
+  },
+  {
+    "id": "e1-01-091",
+    "unit": "e1-01",
+    "level": "word",
+    "pattern": "word-count",
+    "type": "number",
+    "question": "ほんだなに ほんが ならんで いるよ。 ほんは なんさつ あるかな？",
+    "answer": "4",
+    "explanation": "えを みて 1つずつ かぞえると、 4さつ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "book",
+      "count": 4,
+      "layout": "row"
+    }
+  },
+  {
+    "id": "e1-01-092",
+    "unit": "e1-01",
+    "level": "word",
+    "pattern": "word-count",
+    "type": "number",
+    "question": "おさらの うえに あめが のって いるよ。 あめは なんこ あるかな？",
+    "answer": "10",
+    "explanation": "えを みて 1つずつ かぞえると、 10こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "candy",
+      "count": 10,
+      "layout": "two-rows"
+    }
+  },
+  {
+    "id": "e1-01-093",
+    "unit": "e1-01",
+    "level": "word",
+    "pattern": "word-count",
+    "type": "number",
+    "question": "こうえんで どんぐりを ひろったよ。 どんぐりは なんこ あるかな？",
+    "answer": "7",
+    "explanation": "えを みて 1つずつ かぞえると、 7こ あるよ。",
+    "figure": {
+      "kind": "count",
+      "object": "acorn",
+      "count": 7,
+      "layout": "scatter"
+    }
+  },
+  {
+    "id": "e1-01-094",
+    "unit": "e1-01",
+    "level": "word",
+    "pattern": "word-compare",
+    "type": "number",
+    "question": "ひだりの おさらと みぎの おさら、 りんごが おおい ほうは なんこ あるかな？",
+    "answer": "10",
+    "explanation": "ひだりは 10こ、 みぎは 7こ あるよ。 おおい ほうは 10こだね。",
+    "figure": {
+      "kind": "count-two",
+      "object": "apple",
+      "left": {
+        "count": 10,
+        "layout": "row"
+      },
+      "right": {
+        "count": 7,
+        "layout": "two-rows"
+      }
+    }
+  },
+  {
+    "id": "e1-01-095",
+    "unit": "e1-01",
+    "level": "word",
+    "pattern": "word-compare",
+    "type": "number",
+    "question": "ひだりの ふくろと みぎの ふくろ、 あめが おおい ほうは なんこ あるかな？",
+    "answer": "10",
+    "explanation": "ひだりは 8こ、 みぎは 10こ あるよ。 おおい ほうは 10こだね。",
+    "figure": {
+      "kind": "count-two",
+      "object": "candy",
+      "left": {
+        "count": 8,
+        "layout": "two-rows"
+      },
+      "right": {
+        "count": 10,
+        "layout": "scatter"
+      }
+    }
+  },
+  {
+    "id": "e1-01-096",
+    "unit": "e1-01",
+    "level": "word",
+    "pattern": "word-compare",
+    "type": "number",
+    "question": "ひだりの かみと みぎの かみ、 ほしの しいるが おおい ほうは なんこ あるかな？",
+    "answer": "10",
+    "explanation": "ひだりは 10こ、 みぎは 9こ あるよ。 おおい ほうは 10こだね。",
+    "figure": {
+      "kind": "count-two",
+      "object": "star",
+      "left": {
+        "count": 10,
+        "layout": "scatter"
+      },
+      "right": {
+        "count": 9,
+        "layout": "row"
+      }
+    }
+  },
+  {
+    "id": "e1-01-097",
+    "unit": "e1-01",
+    "level": "word",
+    "pattern": "word-compare",
+    "type": "number",
+    "question": "ひだりの はちと みぎの はち、 はなが おおい ほうは なんほん あるかな？",
+    "answer": "10",
+    "explanation": "ひだりは 6ぽん、 みぎは 10ぽん あるよ。 おおい ほうは 10ぽんだね。",
+    "figure": {
+      "kind": "count-two",
+      "object": "flower",
+      "left": {
+        "count": 6,
+        "layout": "row"
+      },
+      "right": {
+        "count": 10,
+        "layout": "two-rows"
+      }
+    }
+  },
+  {
+    "id": "e1-01-098",
+    "unit": "e1-01",
+    "level": "word",
+    "pattern": "word-compare",
+    "type": "number",
+    "question": "ひだりの すいそうと みぎの すいそう、 さかなが おおい ほうは なんびき いるかな？",
+    "answer": "8",
+    "explanation": "ひだりは 8ぴき、 みぎは 2ひき あるよ。 おおい ほうは 8ぴきだね。",
+    "figure": {
+      "kind": "count-two",
+      "object": "fish",
+      "left": {
+        "count": 8,
+        "layout": "two-rows"
+      },
+      "right": {
+        "count": 2,
+        "layout": "scatter"
+      }
+    }
+  },
+  {
+    "id": "e1-01-099",
+    "unit": "e1-01",
+    "level": "word",
+    "pattern": "word-compare",
+    "type": "number",
+    "question": "ひだりの かごと みぎの かご、 どんぐりが おおい ほうは なんこ あるかな？",
+    "answer": "7",
+    "explanation": "ひだりは 2こ、 みぎは 7こ あるよ。 おおい ほうは 7こだね。",
+    "figure": {
+      "kind": "count-two",
+      "object": "acorn",
+      "left": {
+        "count": 2,
+        "layout": "scatter"
+      },
+      "right": {
+        "count": 7,
+        "layout": "row"
+      }
+    }
+  },
+  {
+    "id": "e1-01-100",
+    "unit": "e1-01",
+    "level": "word",
+    "pattern": "word-compare",
+    "type": "number",
+    "question": "ひだりの はこと みぎの はこ、 えんぴつが おおい ほうは なんほん あるかな？",
+    "answer": "6",
+    "explanation": "ひだりは 6ぽん、 みぎは 5ほん あるよ。 おおい ほうは 6ぽんだね。",
+    "figure": {
+      "kind": "count-two",
+      "object": "pencil",
+      "left": {
+        "count": 6,
+        "layout": "row"
+      },
+      "right": {
+        "count": 5,
+        "layout": "two-rows"
+      }
+    }
+  }
+]
